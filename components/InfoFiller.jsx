@@ -2,7 +2,7 @@ import { ShieldCheck, Globe, Headphones } from "lucide-react";
 
 export default function InfoFiller() {
     return (
-        <section className="w-full max-w-6xl mx-auto  bg-white text-center py-8 px-4">
+        <section className="w-full max-w-6xl mx-auto  bg-white text-center my-8 px-4">
             <h2 className="text-4xl font-bold text-blue-700 mb-4">
                 Sme Vašim partnerom v priemysle a energetike
             </h2>

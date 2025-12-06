@@ -31,10 +31,9 @@ export default function Home() {
       <Hero />
       {/* Divider s jemným gradientom */}
       <div className="w-full h-12 bg-linear-to-b from-gray-300 to-white"></div>
-      <ServicesOverview />
-      <SpacerLineLong />
-
       <InfoFiller />
+      <ServicesOverview />
+
       <SpacerLineLong />
 
       <ServicesDetail />

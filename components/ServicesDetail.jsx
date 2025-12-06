@@ -1,55 +1,101 @@
+"use client";
+
+import Image from "next/image";
+
 export default function ServicesDetail() {
-    return (
-        <section className="w-full py-8 px-4">
-            <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8">
+  return (
+    <section className="w-full bg-white px-4 py-16">
+      <div className="mx-auto max-w-6xl space-y-12">
 
-                {/* Automatizácia a regulácia */}
-                <div className="bg-white pb-6 rounded-2xl">
-                    <h3 className="text-4xl font-semibold text-blue-700 text-center mb-4">
-                        Automatizácia a regulácia
-                    </h3>
+        {/* --- BLOCK 1 --- Automatizácia --- */}
+        <div className="flex flex-col overflow-hidden rounded-2xl shadow-md lg:flex-row bg-slate-900">
+          {/* Image */}
+          <div className="relative h-56 w-full lg:w-1/2 md:h-64 lg:h-auto">
+            <Image
+              src="/images/factory1.png"
+              alt="Automatizácia priemyselných liniek"
+              fill
+              className="object-cover"
+            />
+          </div>
 
-                    <p className="text-gray-800 mb-3">
-                        Komplexné dodávky automatizácie priemyselných liniek vrátane projektu, dodávky,
-                        montáže a oživenia zariadení a riadiacich systémov. Poskytujeme záručný a pozáručný servis.
-                    </p>
+          {/* Text */}
+          <div className="flex flex-1 flex-col justify-center p-6 md:p-10 text-white">
+            <h3 className="text-3xl font-semibold md:text-4xl text-blue-400">
+              Automatizácia a regulácia
+            </h3>
 
-                    <ul className="list-disc pl-6 text-gray-800 space-y-1 mb-3">
-                        <li>Dodávka a oživenie technického zariadenia</li>
-                        <li>Dodávka a naprogramovanie riadiaceho systému</li>
-                        <li>Oživenie programu s technickým zariadením</li>
-                        <li>Elektroinštalácie a výroba elektrorozvádzačov</li>
-                    </ul>
+            <p className="mt-4 text-base leading-relaxed text-white/90 md:text-lg">
+              Komplexné dodávky automatizácie priemyselných liniek vrátane
+              projektu, dodávky, montáže a&nbsp;oživenia zariadení a riadiacich
+              systémov. Poskytujeme záručný aj pozáručný servis.
+            </p>
 
-                    <p className="text-gray-800">
-                        Používame SIMATIC, OMRON a vlastné regulátory na báze mikroprocesorov.
-                    </p>
-                </div>
+            <ul className="mt-5 space-y-2 text-base leading-relaxed text-white/90 md:text-lg">
+              {[
+                "Dodávka a oživenie technického zariadenia",
+                "Programovanie riadiacich systémov",
+                "Oživenie programu s technológiou",
+                "Elektroinštalácie a výroba rozvádzačov",
+              ].map((item) => (
+                <li key={item} className="flex gap-3">
+                  <span className="mt-[9px] h-[6px] w-[6px] rounded-full bg-blue-400" />
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
 
-                {/* Energetické zariadenia */}
-                <div className="bg-white pb-6 rounded-2xl">
-                    <h3 className="text-4xl font-semibold text-blue-700 text-center mb-4">
-                        Energetické zariadenia
-                    </h3>
+            <p className="mt-5 text-sm text-white/80 md:text-base">
+              Používame SIMATIC, OMRON a vlastné mikroprocesorové regulátory.
+            </p>
+          </div>
+        </div>
 
-                    <p className="text-gray-800 mb-3">
-                        Komplexné dodávky energetických zariadení vrátane projektovania, realizácie,
-                        naprogramovania, oživenia a skúšok. Poskytujeme záručný a pozáručný servis.
-                    </p>
+        {/* --- BLOCK 2 --- Energetika --- */}
+        <div className="flex flex-col overflow-hidden rounded-2xl shadow-md lg:flex-row-reverse bg-slate-900">
+          {/* Image */}
+          <div className="relative h-56 w-full lg:w-1/2 md:h-64 lg:h-auto">
+            <Image
+              src="/images/factory2.png"
+              alt="Energetické zariadenia"
+              fill
+              className="object-cover"
+            />
+          </div>
 
-                    <ul className="list-disc pl-6 text-gray-800 space-y-1 mb-3">
-                        <li>Kotolne a výmenníkové stanice</li>
-                        <li>Netradičné zdroje tepla a spaľovanie biomasy</li>
-                        <li>Vykurovacie systémy</li>
-                        <li>Zdravotechnické inštalácie</li>
-                    </ul>
+          {/* Text */}
+          <div className="flex flex-1 flex-col justify-center p-6 md:p-10 text-white">
+            <h3 className="text-3xl font-semibold md:text-4xl text-blue-400">
+              Energetické zariadenia
+            </h3>
 
-                    <p className="text-gray-800">
-                        Pôsobíme predovšetkým v oblasti priemyselných a technologických zariadení.
-                    </p>
-                </div>
+            <p className="mt-4 text-base leading-relaxed text-white/90 md:text-lg">
+              Dodávky energetických a vykurovacích systémov vrátane projektovania,
+              realizácie, oživenia a skúšok. Zabezpečujeme spoľahlivú prevádzku
+              a dlhodobý servis.
+            </p>
 
-            </div>
-        </section>
-    );
+            <ul className="mt-5 space-y-2 text-base leading-relaxed text-white/90 md:text-lg">
+              {[
+                "Kotolne a výmenníkové stanice",
+                "Netradičné zdroje tepla a biomasa",
+                "Vykurovacie systémy",
+                "Zdravotechnické inštalácie",
+              ].map((item) => (
+                <li key={item} className="flex gap-3">
+                  <span className="mt-[9px] h-[6px] w-[6px] rounded-full bg-blue-400" />
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+
+            <p className="mt-5 text-sm text-white/80 md:text-base">
+              Špecializujeme sa na priemyselné a technologické prevádzky.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  );
 }
