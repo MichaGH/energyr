@@ -1,12 +1,11 @@
 import Gallery from "@/components/Gallery";
-import Hero from "@/components/Hero";
 import InfoFiller from "@/components/InfoFiller";
-import Navbar from "@/components/UI/NavBar";
 import References from "@/components/References";
 import ServicesDetail from "@/components/ServicesDetail";
 import ServicesOverview from "@/components/ServicesOverview";
 import SpacerLineLong from "@/components/UI/SpacerLineLong";
 import Contact from "@/components/contact";
+import Hero from "@/components/Hero";
 
 export default function Home() {
   const images = [
@@ -33,12 +32,8 @@ export default function Home() {
       <div className="w-full h-12 bg-linear-to-b from-gray-300 to-white"></div>
       <InfoFiller />
       <ServicesOverview />
-
       <SpacerLineLong />
-
       <ServicesDetail />
-      <References />
-
       <SpacerLineLong />
       <Contact />
 

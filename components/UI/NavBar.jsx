@@ -12,23 +12,19 @@ export default function Navbar() {
         </Link>
 
         {/* Hlavné odkazy */}
-        {/* <div className="flex gap-6 text-lg">
-          <Link href="/" className="text-gray-800 hover:text-blue-700">
-            Domov
+        <div className="flex gap-6 text-lg">
+          <Link href="/" className="text-gray-200 hover:text-white">
+            Úvod
           </Link>
 
-          <Link href="#sluzby" className="text-gray-800 hover:text-blue-700">
-            Služby
+          <Link href="/referencie" className="text-gray-200 hover:text-white">
+            Referencie
           </Link>
 
-          <Link href="#o-nas" className="text-gray-800 hover:text-blue-700">
-            O nás
-          </Link>
-
-          <Link href="#kontakt" className="text-gray-800 hover:text-blue-700">
+          <Link href="/kontakt" className="text-gray-200 hover:text-white">
             Kontakt
           </Link>
-        </div> */}
+        </div>
       </div>
     </nav>
   );

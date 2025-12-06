@@ -20,10 +20,9 @@ export default function Footer() {
         <div>
           <h3 className="text-lg font-semibold mb-3">Navigácia</h3>
           <ul className="space-y-2 text-blue-100">
-            <li><Link href="#services" className="hover:text-white">Naše služby</Link></li>
-            <li><Link href="#references" className="hover:text-white">Referencie</Link></li>
-            <li><Link href="#gallery" className="hover:text-white">Galéria</Link></li>
-            <li><Link href="#contact" className="hover:text-white">Kontakt</Link></li>
+            <li><Link href="/" className="hover:text-white">Úvod</Link></li>          
+            <li><Link href="/referencie" className="hover:text-white">Referencie</Link></li>
+            <li><Link href="/kontakt" className="hover:text-white">Kontakt</Link></li>
           </ul>
         </div>
 

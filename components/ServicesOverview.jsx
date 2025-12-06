@@ -2,7 +2,7 @@ import SpacerLine from "./UI/SpacerLine";
 
 export default function ServicesSection() {
   return (
-    <section className="w-full bg-white px-4 my-8 ">
+    <section className="w-full bg-white px-4 py-8 ">
       <div className="mx-auto max-w-6xl">
         {/* Header */}
         <div className="text-center">
@@ -35,7 +35,7 @@ export default function ServicesSection() {
                 "Energetické zariadenia a rozvody",
               ].map((item) => (
                 <li key={item} className="flex gap-2">
-                  <span className="mt-2 h-[5px] w-[5px] flex-shrink-0 rounded-full bg-blue-600" />
+                  <span className="mt-2 h-[5px] w-[5px] shrink-0 rounded-full bg-blue-600" />
                   <span>{item}</span>
                 </li>
               ))}
@@ -60,7 +60,7 @@ export default function ServicesSection() {
                 "SIMATIC a OMRON systémy",
               ].map((item) => (
                 <li key={item} className="flex gap-2">
-                  <span className="mt-2 h-[5px] w-[5px] flex-shrink-0 rounded-full bg-blue-600" />
+                  <span className="mt-2 h-[5px] w-[5px] shrink-0 rounded-full bg-blue-600" />
                   <span>{item}</span>
                 </li>
               ))}
@@ -85,7 +85,7 @@ export default function ServicesSection() {
                 "Vykurovacie systémy budov",
               ].map((item) => (
                 <li key={item} className="flex gap-2">
-                  <span className="mt-2 h-[5px] w-[5px] flex-shrink-0 rounded-full bg-blue-600" />
+                  <span className="mt-2 h-[5px] w-[5px] shrink-0 rounded-full bg-blue-600" />
                   <span>{item}</span>
                 </li>
               ))}

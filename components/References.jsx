@@ -47,7 +47,7 @@ const energyReferences = [
     { year: "2005", location: "Aluprint Vrútky", project: "Rozvody stlačeného vzduchu" },
 ];
 
-export default function ReferencesByType() {
+export default function References() {
     const renderTable = (refs) => (
         <div className="hidden md:block">
             <table className="w-full text-left border-collapse">
